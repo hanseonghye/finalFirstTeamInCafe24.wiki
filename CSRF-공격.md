@@ -19,7 +19,7 @@
 
 
 
-해커는 회원가입을 한뒤 직접 게시글을 작성하고 수정하면서 수정 request에는 다음과 같은 값들이 필요한것을 확인했다.
+해커는 회원가입을 한뒤 직접 게시글을 작성하고 수정하면서 게시글 수정 request에는 다음과 같은 값들이 필요한것을 확인했다.
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img9.png)
 
