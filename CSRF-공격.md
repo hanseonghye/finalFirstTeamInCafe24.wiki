@@ -8,7 +8,15 @@
 
 2008년 1080만 명의 개인정보가 유출된 옥션 해킹사건에 사용된 공격 기법이다.
 
+## 공격법
 
+![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img14.png)
+
+1. 공격자는 게시판에 사용자(== 희생자)가 관심을 가진 만한 게시글에 CSRF 공격 스크립트를 포함하여 등록한다.
+
+2. 사용자는 해당 게시글을 클릭하게 되고 자신도 모르게 서버에 악영향을 끼치는 요청을 하게 된다.
+
+   
 
 
 ## 공격 예제 :memo:
