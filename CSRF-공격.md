@@ -1,4 +1,4 @@
-# :smiling_imp CSRF 공격 :smiling_imp
+# 😈  CSRF 공격 😈 
 
 > Cross Site Request Forgery : 사이트 간 요청 위조
 
@@ -19,7 +19,7 @@
    
 
 
-## 공격 예제 :memo:
+## 공격 예제 📝 
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img7.png)
 
@@ -67,7 +67,7 @@ get 요청의 경우 post 요청 보다 더욱 쉽게 공격 가능하다. 또�
 
 
 
-## 대응 방안 :+1:
+## 대응 방안 👍 
 
 ### CSRF 토큰 사용
 
