@@ -65,41 +65,42 @@ get 요청의 경우 post 요청 보다 더욱 쉽게 공격 가능하다. 또�
 
 요청을 할때 파라미터 값으로 서버와 약속된 정해진 무작위 값을 전달함으로써 믿을 수 있는 요청이라는 것을 인증하는 것이다.
 
+
 1. 클라이언트가 폼이 존재하는 html 페이지를 요청한다.
+
 2. 서버는 응답에 두 가지 토큰을 포함시켜 반환한다. 이 두 값은 해커가 추측할 수 없도록 무작위로 생성된다.
    1. 쿠키에 저장되는 값.
    
       타 도메인에서 쿠키의 값을 조회 못한다는 점을 이용
    
    2. form 필드에 해당하는 값.
+
+    ```java
+    // 토큰 값 생성 및 전달
+    String csrfToken = UUID.randomUUID().toString();
+    session.setAttribute(Session.CSRF_TOKEN, csrfToken);
+    ```
+   
+   ```html
+   <form action='', method='post'>
+       <input type="hidden" name="csrfToken" value="${sessionScope._CSRF_TOKEN_}" />
+           ...
+   </form>
+   ```
+   
+   
 3. 클라이언트가 폼을 제출할 때, 두개의 토큰이 모두 서버로 재 전송돼야 한다. 만약 두 토큰 중 하나라도 일치하지 않으면 서버는 해당 요청을 허용하지 않는다.
-
-```java
-// 토큰 값 생성 및 전달
-String csrfToken = UUID.randomUUID().toString();
-session.setAttribute(Session.CSRF_TOKEN, csrfToken);
-```
-
-
-
-```html
-<form action='', method='post'>
-    <input type="hidden" name="csrfToken" value="${sessionScope._CSRF_TOKEN_}" />
-        ...
-</form>
-```
+   ```java
+   // 토큰 값 비교
+   String storedCsrfToken = (String) session.getAttribute(Session.CSRF_TOKEN);
+   String requestedCsrfToken = request.getParameter("csrfToken");
+   
+   if( storedCsrfToken == null || !storedCsrfToken.equals(requestedCsrfToken)){
+       return "/board";
+   }
+   ```
 
 
-
-```java
-// 토큰 값 비교
-String storedCsrfToken = (String) session.getAttribute(Session.CSRF_TOKEN);
-String requestedCsrfToken = request.getParameter("csrfToken");
-        
-if( storedCsrfToken == null || !storedCsrfToken.equals(requestedCsrfToken)){
-    return "/board";
-}
-```
 
 
 
