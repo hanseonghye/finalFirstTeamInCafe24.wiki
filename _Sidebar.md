@@ -1,4 +1,4 @@
-[SQL Injection](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/SQL%20Injection/SQL%20Injection.md)
+[SQL Injection](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/SQL-Injection22)
 
 [CSRF 공격](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/CSRF-%EA%B3%B5%EA%B2%A9)
 
