@@ -10,6 +10,7 @@
 
 
 
+
 ## 공격 예제 :memo:
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img7.png)
@@ -55,6 +56,8 @@ csrf 공격은 이 사이트에 이미 피해자가 될 유저의 세션이 저�
 
 
 get 요청의 경우 post 요청 보다 더욱 쉽게 공격 가능하다. 또한 html에서 img 태그의 src 값으로 get 요청의 url을 넣음으로써 공격하는 방법도 있다. 대부분의 페이지가 이미지의 값을 필터링하지 않는 다는 점을 이용했다.
+
+
 
 ## 대응 방안 :+1:
 
