@@ -1,1 +1,1 @@
-https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/SQL-Injection22
+https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/SQL-Injection1
