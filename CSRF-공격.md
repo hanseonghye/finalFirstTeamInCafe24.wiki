@@ -1,4 +1,4 @@
-# :smiling_imp:CSRF 공격 :smiling_imp:
+# :smiling_imp CSRF 공격 :smiling_imp
 
 > Cross Site Request Forgery : 사이트 간 요청 위조
 
@@ -126,7 +126,7 @@ Referer는 http 헤더에 있는 정보로, 해당 요청이 요청된 페이지
 
 ### 사용자와 상호 처리 기능 적용
 
-CAPTCHA(사용자가 실제 사람인지 컴퓨터 프로그램 인지를 구별하는 기술)와 같은 사용자 상호 처리 가능한 기법을 적용한다. 뚫기 매우 쉬워 보이지만 정교한 CAPTCHA는 [바둑을 인공지능으로 풀어내는 것](https://namu.wiki/w/알파고) 이상으로 어렵다고 한다.
+CAPTCHA(사용자가 실제 사람인지 컴퓨터 프로그램 인지를 구별하는 기술)와 같은 사용자 상호 처리 가능한 기법을 적용한다. 뚫기 매우 쉬워 보이지만 정교한 CAPTCHA는 바둑을 인공지능으로 풀어내는 것 이상으로 어렵다고 한다.
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img6.png)
 
