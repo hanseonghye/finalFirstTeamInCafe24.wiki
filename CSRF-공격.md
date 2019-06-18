@@ -50,7 +50,7 @@ csrf 공격은 이 사이트에 이미 피해자가 될 유저의 세션이 저�
 
 수정을 완료한 뒤 관리자가 해당글을 보고 버튼을 클릭하면 post 요청이 가고 다음과 같이 글이 수정된다.
 
-![img](./img/img12.png)
+![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/csrf/img12.png)
 
 
 
