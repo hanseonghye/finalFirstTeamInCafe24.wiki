@@ -97,9 +97,9 @@ A/B 테스트는 개인, 팀, 회사는 결과에 대한 데이터를 수집하�
 
 
 
-![1561026936103](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/ab_test/9.png)
+![9](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/ab_test/9.png)
 
-![1561027021038](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/ab_test/10.png)
+![10](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/ab_test/10.png)
 
 
 
