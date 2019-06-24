@@ -6,4 +6,4 @@
 ### [테스트 방법론]()
 ### [보안 측정 방법]()
 
-### [웹로봇](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/%EC%9B%B9-%EB%A1%9C%EB%B4%87)
+### [웹로봇](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/%EC%9B%B9%EB%A1%9C%EB%B4%87)
