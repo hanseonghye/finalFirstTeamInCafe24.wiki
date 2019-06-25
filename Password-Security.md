@@ -297,3 +297,11 @@ assertTrue(encoder.matches("myPassword", result));
 
   
 
+### References
+
+[Password Security](https://patrickmn.com/security/storing-passwords-securely/)
+
+[PBKDF2](https://ironmask.net/202)
+
+
+
