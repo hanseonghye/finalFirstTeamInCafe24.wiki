@@ -182,7 +182,7 @@ ES를 사용하기 위한 Rest API URL 포맷은 다음과 같다.
 
 ### 수정하기 [update]
 
-![img](D:/hsh/git/TIL/%EC%9A%A9%EC%96%B4/img/img17.png)
+![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img17.png)
 
 
 
