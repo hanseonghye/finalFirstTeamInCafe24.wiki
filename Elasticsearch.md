@@ -6,7 +6,7 @@
 
 
 
-## :pushpin: ElasticSearch 구조
+## 📌  ElasticSearch 구조 
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img18.png)
 
@@ -86,7 +86,7 @@
 
 
 
-## :pushpin: 역색인
+## 📌  역색인
 
 ES가 빠른 이유와도 같다.
 
@@ -96,7 +96,7 @@ ES가 빠른 이유와도 같다.
 
 
 
-## :pushpin: 사용하기
+## 📌  사용하기
 
 ### 설치
 
