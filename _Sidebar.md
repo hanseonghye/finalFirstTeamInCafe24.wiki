@@ -21,4 +21,4 @@
 
 [Password Security](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/Password-Security)
 
-[Elasticsearch] (https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/Elasticsearch)
+[Elasticsearch](https://github.com/hanseonghye/finalFirstTeamInCafe24/wiki/Elasticsearch)
