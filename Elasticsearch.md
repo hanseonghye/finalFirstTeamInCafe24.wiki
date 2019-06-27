@@ -1,10 +1,10 @@
-> Java로 만들어진 분산 검색 엔진
+> Java로 만들어진 분산 검색 엔진.
 >
 > 방대한 양의 데이터를 신속하게, 거의 실시간으로 저장, 검색 할 수 있다.
 
 
 
-## 📌  ElasticSearch 구조 
+## 📌  ElasticSearch 구조
 
 ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img18.png)
 
@@ -27,7 +27,7 @@
 
 - Master Node
 
-  - 전체 클러스터의 상태에 대한 Meat 정보를 관리하는 노드.
+  - 전체 클러스터의 상태에 대한 Meta 정보를 관리하는 노드.
   - 여기서 master 노드가 하는 역할은 다음과 같다.
     1. 인덱스 생성, 삭제
     2. 노드들의 추적 및 관리
@@ -82,17 +82,7 @@
 
   ​	위 그림과 같이 중복되지 않게 각 노드에 존재하게 된다. 따라서 하나의 노드에 문제가 발생해도 나머지 노드에 모든 데이터 shard들이 존재하기 때문에 정상적인 서비스가 가능하며 문제가 없는 노드에 있던 replica shard가 primary shard가 된다.
 
-
-
-## 📌  역색인
-
-ES가 빠른 이유와도 같다.
-
-"Lorem Ipsum is simply dummy text of the printing and typesetting industry"
-
-예를 들어 이 문장을 모두 파싱해서 각 단어들을(Lorem, lpsum, ... ) 저장하고 대문자는 소문자 처리, 유사어 체크 등의 작업을 통해 텍스트를 저장한다. 따라서 RDBMS보다 Full Text Search에 빠른 성능을 보인다.
-
-
+  
 
 ## 📌  사용하기
 
@@ -102,7 +92,7 @@ ES가 빠른 이유와도 같다.
 
 윈도우 기준으로 `bin/elasticsearch.bat` 파일을 실행시키면 시작하며 `localhost:9200`에 접속했을 때 다음과 같은 결과가 뜨면 잘 설치 된 것이다.
 
-![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img18.png)
+![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img15.png)
 
 기본으로 `9200`,` 9300` 포트가 사용되며, 9200 포트는 HTTP로, 9300은 TCP로 바인딩 된다.
 
@@ -133,7 +123,9 @@ ES가 빠른 이유와도 같다.
 | update  | put / post |
 | delete  | delete     |
 
+- insert에서 post를 사용하면 index값을 넣지 않아도 자동생성 된다.
 
+  
 
 ### URL 포맷
 
@@ -174,9 +166,11 @@ ES를 사용하기 위한 Rest API URL 포맷은 다음과 같다.
 
 ### 조회하기 [select]
 
-`localhost:9200/webdb/user/_search` <-- 전체 검색
+GET : `localhost:9200/webdb/user/_search` <-- 전체 검색
 
-`localhost:9200/webdb/user/1`  <-- id값으로 조회
+GET : `localhost:9200/webdb/user/1`  <-- id값으로 조회
+
+GET : `localhost:9200/webdb/user/1?_search?q=name:*한*` <-- name에 '한'이 들어간 데이터 검색
 
 
 
@@ -186,13 +180,18 @@ ES를 사용하기 위한 Rest API URL 포맷은 다음과 같다.
 
 
 
-### index 조회 [desc]
-
-`localhost:9200/webdb`
-
-
-
 그밖에 클러스터 수, 상태 등을 명령어를 통해 확인 할 수 있이며 튜닝할 수 있다.
+
+
+
+## 📌  역색인
+
+ES가 빠른 이유와도 같다.
+
+"Lorem Ipsum is simply dummy text of the printing and typesetting industry"
+
+예를 들어 이 문장을 모두 파싱해서 각 단어들을(Lorem, lpsum, ... ) 저장하고 대문자는 소문자 처리, 유사어 체크 등의 작업을 통해 텍스트를 저장한다. 따라서 RDBMS보다 Full Text Search에 빠른 성능을 보인다.
+
 
 ------
 
@@ -204,22 +203,29 @@ ES를 사용하기 위한 Rest API URL 포맷은 다음과 같다.
 
 ES는 검색을 위해 단독으로 사용되기도 하지만, ELK(ElasticSearch / Logstatsh / Kibana ) 스택으로써 로그분석에도 사용된다.
 
+### 로그의 중요성
+
+대규모 서비스에서 로그 처리를 하다보면 하루에 수십기가가 넘는 로그가 쌓이기도 한다. 이런 서비스의 경우 로드밸런싱을 하게 되고 서버도 나뉘게 되며 로그도 따로 저장하게 된다. 그래서 로그를 한 곳으로 집중시키고 분석하며, 적당한 쿼리를 만들어 원하는 데이터를 도출해 낼 수 있는 로그 관리 솔루션이 있는데 ELK는 이 중 하나이다.
+
 ### ELK 스택
 
 - Logstash
   - 다양한 파일 (DB, csv, ..)의 로그 또는 데이터를 수집, 집계, 파싱하여 ElasticSearch로 전달.
+  - 만약 3대의 서버에서 시스템이 운영되고 있다면 각 서버별로 Logstash가 동작해야 한다.
+  - 로그가 빠르게 쌓일 경우를 대비해 로그가 바로 ES로 가는 것이 아닌 Redis와 같은 디비를 중간 데이터 수집 Queue로 사용한다.
+  - 이후 Redis에 쌓인 로그들을 ES에 적재하는 Indexer Logstash가 동작한다.
 - ElasticSearch
   - Logstash로부터 받은 데이터를 검색 및 집계하여 필요한 관심 있는 정보를 획득
 - Kibana 
-  - ElasticSearch의 빠른 검색을 통해 데이터를 시각화 및 모니터링
+  - 데이터를 시각화 및 실시간 모니터링
 
-
-
-
+![elk스택 예시](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img21.png)
 
 
 
 <https://victorydntmd.tistory.com/308>
 
 [https://vigorfintech.wordpress.com/2018/10/23/elasticsearch-%EB%85%B8%EB%93%9C-shard-replica/](https://vigorfintech.wordpress.com/2018/10/23/elasticsearch-노드-shard-replica/)
+
+[https://medium.com/chequer/elkr-elasticsearch-logstash-kibana-redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EB%B6%84%EC%84%9D-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0-f3dd9dfae622](https://medium.com/chequer/elkr-elasticsearch-logstash-kibana-redis-를-이용한-로그분석-환경-구축하기-f3dd9dfae622)
 
