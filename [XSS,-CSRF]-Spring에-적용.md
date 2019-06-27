@@ -165,11 +165,11 @@ public String[] getParameterValues(String parameter) {
 
 ### 적용 결과
 
-![board_lucy적용](C:\Users\bit\Desktop\typora\board_lucy적용.PNG)
+![board_lucy적용](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%EA%B9%80%EC%84%B1%EB%AA%A8/board_lucy%EC%A0%81%EC%9A%A9.PNG)
 
-![board_lucy적용2](C:\Users\bit\Desktop\typora\board_lucy적용2.PNG)
+![board_lucy적용2](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%EA%B9%80%EC%84%B1%EB%AA%A8/board_lucy%EC%A0%81%EC%9A%A92.PNG)
 
-![guestbook_lucy 적용](C:\Users\bit\Desktop\typora\guestbook_lucy 적용.PNG)
+![guestbook_lucy 적용](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%EA%B9%80%EC%84%B1%EB%AA%A8/guestbook_lucy%20%EC%A0%81%EC%9A%A9.PNG)
 
 #### Reference
 
@@ -309,7 +309,8 @@ public class AuthLoginInterceptor extends HandlerInterceptorAdapter {
 		}
 ```
 
-
+[1](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%EA%B9%80%EC%84%B1%EB%AA%A8/token1.PNG)
+[2](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%EA%B9%80%EC%84%B1%EB%AA%A8/token2.PNG)
 
 ### Spring  security 
 
