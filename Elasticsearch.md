@@ -27,7 +27,7 @@
 
 - Master Node
 
-  - 전체 클러스터의 상태에 대한 Meta 정보를 관리하는 노드.
+  - 전체 클러스터의 상태에 대한 정보를 관리하는 노드.
   - 여기서 master 노드가 하는 역할은 다음과 같다.
     1. 인덱스 생성, 삭제
     2. 노드들의 추적 및 관리
@@ -50,7 +50,7 @@
 
    ![img](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img19.png)
 
-   같은 테이블 스키마를 가진 데이터를 다수의 데이터베이스에 부산하여 저장하는 방법.
+   같은 테이블 스키마를 가진 데이터를 다수의 데이터베이스에 분산하여 저장하는 방법.
 
    즉 ElasticSearch에서 스케일 아웃을 위해 index를 여러 shard로 쪼갠것.
 
@@ -75,7 +75,7 @@
 
 - replica가 필요한 이유
 
-  1. 검색 서능
+  1. 검색 성능
   2. 장애 복구
 
   ![replica가 필요한 이유](https://github.com/hanseonghye/finalFirstTeamInCafe24/blob/master/img/%ED%95%9C%EC%84%B1%ED%98%9C/elas/img20.png)
