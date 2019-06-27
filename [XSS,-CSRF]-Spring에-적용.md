@@ -1,10 +1,5 @@
 스프링 XSS, CSRF 적용
 
-XSS
-
-https://kutar37.tistory.com/entry/spring-xss-filter
-
-[https://postitforhooney.tistory.com/entry/SpringSecurity-%EC%B4%88%EB%B3%B4%EC%9E%90%EA%B0%80-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-Spring-Security-%ED%8D%BC%EC%98%B4?category=670929](https://postitforhooney.tistory.com/entry/SpringSecurity-초보자가-이해하는-Spring-Security-퍼옴?category=670929)
 
 # XSS, CSRF 적용
 
